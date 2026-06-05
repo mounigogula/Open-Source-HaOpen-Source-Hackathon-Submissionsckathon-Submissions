@@ -11,7 +11,6 @@
 **College/University:** MLR Institute of Technology (MLRIT)
 
 ---
-
 ## Project Details
 
 **Project Title:** Medicine Capture
