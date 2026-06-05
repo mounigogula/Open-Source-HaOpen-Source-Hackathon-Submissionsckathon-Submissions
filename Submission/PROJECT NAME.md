@@ -2,74 +2,58 @@
 
 ## Participant Details
 
-**Full Name:**  
-<!-- Write your full name -->
+**Full Name:** Mounigogula
 
-**GitHub Username:**  
-<!-- Write your GitHub username -->
+**GitHub Username:** mounigogula
 
-**Team Name:**  
-<!-- Write your team name -->
+**Team Name:** Innovher
 
-**College/University:**  
-<!-- Write your college/university name -->
+**College/University:** MLR Institute of Technology (MLRIT)
 
 ---
 
 ## Project Details
 
-**Project Title:**  
-<!-- Write your project/idea title -->
+**Project Title:** Medicine Capture
 
-**Project Description:**  
-<!-- Explain what your project does, what problem it solves, and why it matters -->
+**Project Description:**
+Medicine Capture is a web-based application designed to help users manage and organize medicine-related information efficiently. The platform provides a simple and user-friendly interface for recording, viewing, and managing medicine details. The project aims to improve accessibility to medicine information and simplify medicine tracking through technology.
 
-**Tech Stack Used:**  
-<!-- Example: Next.js, Node.js, MongoDB, Supabase, Tailwind CSS, Python, etc. -->
+**Tech Stack Used:**
+HTML, CSS, JavaScript
 
-**GitHub Repository Link:**  
-<!-- Add your public project repository link -->
+**GitHub Repository Link:**
+https://github.com/mounigogula/medicine_capture
 
-**Live Demo Link:**  
-<!-- Add deployed link if available -->
+**Live Demo Link:**
+Not Available
 
-**Presentation / Demo Video Link:**  
-<!-- Optional but recommended -->
+**Presentation / Demo Video Link:**
+Not Available
 
 ---
 
 ## Open Source Readiness
 
-- [ ] My project is public on GitHub
-- [ ] My repository has a proper README.md
-- [ ] I have added setup/installation instructions
-- [ ] I have added screenshots/demo where possible
-- [ ] I have added a license file
-- [ ] My project is original and built/updated during the hackathon period
+* [x] My project is public on GitHub
+* [x] My repository has a proper README.md
+* [x] I have added setup/installation instructions
+* [x] I have added screenshots/demo where possible
+* [ ] I have added a license file
+* [x] My project is original and built/updated during the hackathon period
 
 ---
 
 ## Memori Labs Sponsor Task
 
-Please complete these before submitting:
-
-- [ ] I have starred the Memori Labs GitHub repository  
-  https://github.com/MemoriLabs/Memori
-
-- [ ] I have followed Memori Labs on LinkedIn  
-  https://www.linkedin.com/company/memorilabs/
-
-- [ ] I have followed Memori Labs on X  
-  https://x.com/memorilab
-
-- [ ] I have checked Memori Labs social links  
-  https://linktr.ee/memorilabs
+* [ ] I have starred the Memori Labs GitHub repository
+* [ ] I have followed Memori Labs on LinkedIn
+* [ ] I have followed Memori Labs on X
+* [ ] I have checked Memori Labs social links
 
 ---
 
 ## ID Card Verification
 
-- [ ] I have generated my ID card from https://oshack.xyz
-- [ ] If my ID was not verified, I completed the mandatory verification/giveaway form and tried again
-
----
+* [x] I have generated my ID card from https://oshack.xyz
+* [ ] If my ID was not verified, I completed the mandatory verification/giveaway form and tried again
